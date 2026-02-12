@@ -128,17 +128,7 @@ navbar.innerHTML = `
         </ul>
       </nav>
 
-      <div class="mt-5 rounded-2xl bg-slate-50 p-4 ring-1 ring-slate-200">
-        <div class="flex items-start gap-3">
-          <span class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-white text-[#002366] ring-1 ring-slate-200">
-            <i class="fa-solid fa-wand-magic-sparkles"></i>
-          </span>
-          <div class="min-w-0">
-            <p class="text-sm font-semibold text-slate-900">VIP UI, minimal noise</p>
-            <p class="mt-1 text-sm text-slate-600">Everything you need, nothing you don’t.</p>
-          </div>
-        </div>
-      </div>
+     
     </div>
   </aside>
 `;
